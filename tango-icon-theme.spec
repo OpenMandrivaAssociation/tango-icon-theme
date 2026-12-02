@@ -4,10 +4,10 @@
 Summary:	Tango icon theme
 Name:		tango-icon-theme
 Version:	0.8.90
-Release:	6
+Release:	7
 License:	Public Domain
 Group:		Graphical desktop/Other
-URL:		https://tango.freedesktop.org/Tango_Icon_Library#Download
+URL:		https://git.golem.linux.it/matteobin/tango-icon-theme
 Source0:	http://tango.freedesktop.org/releases/%{name}-%{version}.tar.bz2
 Source1:	http://tango.freedesktop.org/releases/%{extraname}-%{extraversion}.tar.bz2
 # http://www.gnome-look.org/content/show.php?content=41229
